@@ -35,14 +35,14 @@ const RAW_RUNTIME_STATE =
           ["ts-node", "virtual:87c33552991bc71890452e9153aee6430d259d4a06e76baa636e0680679365beb3ff552d12e9cd65c3b348b8ebae5bc820f39107509dea3c8d2dcf8dc52bdc52#npm:10.9.2"],\
           ["tsconfig-paths", "npm:4.2.0"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
-          ["ws", "virtual:7b8183fa17935e9277c71326b6374a2aa30cbc3f62e9a3e71b424145023cf1b09fd715bb037d68e2ac7b0658583a2df6fc0c9d164660f14b69e2a6c1bacf1f24#npm:8.21.0"]\
+          ["ws", "virtual:87c33552991bc71890452e9153aee6430d259d4a06e76baa636e0680679365beb3ff552d12e9cd65c3b348b8ebae5bc820f39107509dea3c8d2dcf8dc52bdc52#npm:8.23.0"]\
         ],\
         "linkType": "SOFT"\
       }]\
     ]],\
     ["@cspotcode/source-map-support", [\
       ["npm:0.8.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@cspotcode-source-map-support-npm-0.8.1-964f2de99d-10c0.zip/node_modules/@cspotcode/source-map-support/",\
+        "packageLocation": "../../.yarn/berry/cache/@cspotcode-source-map-support-npm-0.8.1-964f2de99d-10c0.zip/node_modules/@cspotcode/source-map-support/",\
         "packageDependencies": [\
           ["@cspotcode/source-map-support", "npm:0.8.1"],\
           ["@jridgewell/trace-mapping", "npm:0.3.9"]\
@@ -52,7 +52,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@discordjs/builders", [\
       ["npm:1.14.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-builders-npm-1.14.1-a11321faef-10c0.zip/node_modules/@discordjs/builders/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-builders-npm-1.14.1-a11321faef-10c0.zip/node_modules/@discordjs/builders/",\
         "packageDependencies": [\
           ["@discordjs/builders", "npm:1.14.1"],\
           ["@discordjs/formatters", "npm:0.6.2"],\
@@ -68,14 +68,14 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@discordjs/collection", [\
       ["npm:1.5.3", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-collection-npm-1.5.3-ea9e0ca74b-10c0.zip/node_modules/@discordjs/collection/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-collection-npm-1.5.3-ea9e0ca74b-10c0.zip/node_modules/@discordjs/collection/",\
         "packageDependencies": [\
           ["@discordjs/collection", "npm:1.5.3"]\
         ],\
         "linkType": "HARD"\
       }],\
       ["npm:2.1.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-collection-npm-2.1.1-fcbdb0bac5-10c0.zip/node_modules/@discordjs/collection/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-collection-npm-2.1.1-fcbdb0bac5-10c0.zip/node_modules/@discordjs/collection/",\
         "packageDependencies": [\
           ["@discordjs/collection", "npm:2.1.1"]\
         ],\
@@ -84,7 +84,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@discordjs/formatters", [\
       ["npm:0.6.2", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-formatters-npm-0.6.2-2303207b86-10c0.zip/node_modules/@discordjs/formatters/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-formatters-npm-0.6.2-2303207b86-10c0.zip/node_modules/@discordjs/formatters/",\
         "packageDependencies": [\
           ["@discordjs/formatters", "npm:0.6.2"],\
           ["discord-api-types", "npm:0.38.49"]\
@@ -94,7 +94,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@discordjs/rest", [\
       ["npm:2.6.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-rest-npm-2.6.0-2f2e64077a-10c0.zip/node_modules/@discordjs/rest/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-rest-npm-2.6.0-2f2e64077a-10c0.zip/node_modules/@discordjs/rest/",\
         "packageDependencies": [\
           ["@discordjs/collection", "npm:2.1.1"],\
           ["@discordjs/rest", "npm:2.6.0"],\
@@ -110,7 +110,7 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }],\
       ["npm:2.6.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-rest-npm-2.6.1-a45a5b1c89-10c0.zip/node_modules/@discordjs/rest/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-rest-npm-2.6.1-a45a5b1c89-10c0.zip/node_modules/@discordjs/rest/",\
         "packageDependencies": [\
           ["@discordjs/collection", "npm:2.1.1"],\
           ["@discordjs/rest", "npm:2.6.1"],\
@@ -128,14 +128,14 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@discordjs/util", [\
       ["npm:1.1.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-util-npm-1.1.1-0ab42a9708-10c0.zip/node_modules/@discordjs/util/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-util-npm-1.1.1-0ab42a9708-10c0.zip/node_modules/@discordjs/util/",\
         "packageDependencies": [\
           ["@discordjs/util", "npm:1.1.1"]\
         ],\
         "linkType": "HARD"\
       }],\
       ["npm:1.2.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-util-npm-1.2.0-03cc066901-10c0.zip/node_modules/@discordjs/util/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-util-npm-1.2.0-03cc066901-10c0.zip/node_modules/@discordjs/util/",\
         "packageDependencies": [\
           ["@discordjs/util", "npm:1.2.0"],\
           ["discord-api-types", "npm:0.38.49"]\
@@ -145,7 +145,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@discordjs/ws", [\
       ["npm:1.2.3", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@discordjs-ws-npm-1.2.3-7b8183fa17-10c0.zip/node_modules/@discordjs/ws/",\
+        "packageLocation": "../../.yarn/berry/cache/@discordjs-ws-npm-1.2.3-7b8183fa17-10c0.zip/node_modules/@discordjs/ws/",\
         "packageDependencies": [\
           ["@discordjs/collection", "npm:2.1.1"],\
           ["@discordjs/rest", "npm:2.6.0"],\
@@ -163,7 +163,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@jridgewell/resolve-uri", [\
       ["npm:3.1.2", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@jridgewell-resolve-uri-npm-3.1.2-5bc4245992-10c0.zip/node_modules/@jridgewell/resolve-uri/",\
+        "packageLocation": "../../.yarn/berry/cache/@jridgewell-resolve-uri-npm-3.1.2-5bc4245992-10c0.zip/node_modules/@jridgewell/resolve-uri/",\
         "packageDependencies": [\
           ["@jridgewell/resolve-uri", "npm:3.1.2"]\
         ],\
@@ -172,7 +172,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@jridgewell/sourcemap-codec", [\
       ["npm:1.5.5", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@jridgewell-sourcemap-codec-npm-1.5.5-5189d9fc79-10c0.zip/node_modules/@jridgewell/sourcemap-codec/",\
+        "packageLocation": "../../.yarn/berry/cache/@jridgewell-sourcemap-codec-npm-1.5.5-5189d9fc79-10c0.zip/node_modules/@jridgewell/sourcemap-codec/",\
         "packageDependencies": [\
           ["@jridgewell/sourcemap-codec", "npm:1.5.5"]\
         ],\
@@ -181,7 +181,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@jridgewell/trace-mapping", [\
       ["npm:0.3.9", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@jridgewell-trace-mapping-npm-0.3.9-91625cd7fb-10c0.zip/node_modules/@jridgewell/trace-mapping/",\
+        "packageLocation": "../../.yarn/berry/cache/@jridgewell-trace-mapping-npm-0.3.9-91625cd7fb-10c0.zip/node_modules/@jridgewell/trace-mapping/",\
         "packageDependencies": [\
           ["@jridgewell/resolve-uri", "npm:3.1.2"],\
           ["@jridgewell/sourcemap-codec", "npm:1.5.5"],\
@@ -192,7 +192,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@sapphire/async-queue", [\
       ["npm:1.5.5", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@sapphire-async-queue-npm-1.5.5-56f98d9a34-10c0.zip/node_modules/@sapphire/async-queue/",\
+        "packageLocation": "../../.yarn/berry/cache/@sapphire-async-queue-npm-1.5.5-56f98d9a34-10c0.zip/node_modules/@sapphire/async-queue/",\
         "packageDependencies": [\
           ["@sapphire/async-queue", "npm:1.5.5"]\
         ],\
@@ -201,7 +201,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@sapphire/shapeshift", [\
       ["npm:4.0.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@sapphire-shapeshift-npm-4.0.0-4404f163f8-10c0.zip/node_modules/@sapphire/shapeshift/",\
+        "packageLocation": "../../.yarn/berry/cache/@sapphire-shapeshift-npm-4.0.0-4404f163f8-10c0.zip/node_modules/@sapphire/shapeshift/",\
         "packageDependencies": [\
           ["@sapphire/shapeshift", "npm:4.0.0"],\
           ["fast-deep-equal", "npm:3.1.3"],\
@@ -212,14 +212,14 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@sapphire/snowflake", [\
       ["npm:3.5.3", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@sapphire-snowflake-npm-3.5.3-427ca2a4ee-10c0.zip/node_modules/@sapphire/snowflake/",\
+        "packageLocation": "../../.yarn/berry/cache/@sapphire-snowflake-npm-3.5.3-427ca2a4ee-10c0.zip/node_modules/@sapphire/snowflake/",\
         "packageDependencies": [\
           ["@sapphire/snowflake", "npm:3.5.3"]\
         ],\
         "linkType": "HARD"\
       }],\
       ["npm:3.5.5", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@sapphire-snowflake-npm-3.5.5-b8f02df6fe-10c0.zip/node_modules/@sapphire/snowflake/",\
+        "packageLocation": "../../.yarn/berry/cache/@sapphire-snowflake-npm-3.5.5-b8f02df6fe-10c0.zip/node_modules/@sapphire/snowflake/",\
         "packageDependencies": [\
           ["@sapphire/snowflake", "npm:3.5.5"]\
         ],\
@@ -228,7 +228,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@tsconfig/node10", [\
       ["npm:1.0.12", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@tsconfig-node10-npm-1.0.12-413b585710-10c0.zip/node_modules/@tsconfig/node10/",\
+        "packageLocation": "../../.yarn/berry/cache/@tsconfig-node10-npm-1.0.12-413b585710-10c0.zip/node_modules/@tsconfig/node10/",\
         "packageDependencies": [\
           ["@tsconfig/node10", "npm:1.0.12"]\
         ],\
@@ -237,7 +237,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@tsconfig/node12", [\
       ["npm:1.0.11", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@tsconfig-node12-npm-1.0.11-9710d1c61b-10c0.zip/node_modules/@tsconfig/node12/",\
+        "packageLocation": "../../.yarn/berry/cache/@tsconfig-node12-npm-1.0.11-9710d1c61b-10c0.zip/node_modules/@tsconfig/node12/",\
         "packageDependencies": [\
           ["@tsconfig/node12", "npm:1.0.11"]\
         ],\
@@ -246,7 +246,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@tsconfig/node14", [\
       ["npm:1.0.3", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@tsconfig-node14-npm-1.0.3-15321421d2-10c0.zip/node_modules/@tsconfig/node14/",\
+        "packageLocation": "../../.yarn/berry/cache/@tsconfig-node14-npm-1.0.3-15321421d2-10c0.zip/node_modules/@tsconfig/node14/",\
         "packageDependencies": [\
           ["@tsconfig/node14", "npm:1.0.3"]\
         ],\
@@ -255,7 +255,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@tsconfig/node16", [\
       ["npm:1.0.4", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@tsconfig-node16-npm-1.0.4-b7cb87d859-10c0.zip/node_modules/@tsconfig/node16/",\
+        "packageLocation": "../../.yarn/berry/cache/@tsconfig-node16-npm-1.0.4-b7cb87d859-10c0.zip/node_modules/@tsconfig/node16/",\
         "packageDependencies": [\
           ["@tsconfig/node16", "npm:1.0.4"]\
         ],\
@@ -264,7 +264,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@types/node", [\
       ["npm:24.10.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@types-node-npm-24.10.1-d514f50dfd-10c0.zip/node_modules/@types/node/",\
+        "packageLocation": "../../.yarn/berry/cache/@types-node-npm-24.10.1-d514f50dfd-10c0.zip/node_modules/@types/node/",\
         "packageDependencies": [\
           ["@types/node", "npm:24.10.1"],\
           ["undici-types", "npm:7.16.0"]\
@@ -274,7 +274,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@types/ws", [\
       ["npm:8.18.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@types-ws-npm-8.18.1-61dc106ff0-10c0.zip/node_modules/@types/ws/",\
+        "packageLocation": "../../.yarn/berry/cache/@types-ws-npm-8.18.1-61dc106ff0-10c0.zip/node_modules/@types/ws/",\
         "packageDependencies": [\
           ["@types/node", "npm:24.10.1"],\
           ["@types/ws", "npm:8.18.1"]\
@@ -284,7 +284,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["@vladfrangu/async_event_emitter", [\
       ["npm:2.4.7", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/@vladfrangu-async_event_emitter-npm-2.4.7-d16b2a9399-10c0.zip/node_modules/@vladfrangu/async_event_emitter/",\
+        "packageLocation": "../../.yarn/berry/cache/@vladfrangu-async_event_emitter-npm-2.4.7-d16b2a9399-10c0.zip/node_modules/@vladfrangu/async_event_emitter/",\
         "packageDependencies": [\
           ["@vladfrangu/async_event_emitter", "npm:2.4.7"]\
         ],\
@@ -293,7 +293,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["acorn", [\
       ["npm:8.15.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/acorn-npm-8.15.0-0764cf600e-10c0.zip/node_modules/acorn/",\
+        "packageLocation": "../../.yarn/berry/cache/acorn-npm-8.15.0-0764cf600e-10c0.zip/node_modules/acorn/",\
         "packageDependencies": [\
           ["acorn", "npm:8.15.0"]\
         ],\
@@ -302,7 +302,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["acorn-walk", [\
       ["npm:8.3.4", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/acorn-walk-npm-8.3.4-a75fa85ead-10c0.zip/node_modules/acorn-walk/",\
+        "packageLocation": "../../.yarn/berry/cache/acorn-walk-npm-8.3.4-a75fa85ead-10c0.zip/node_modules/acorn-walk/",\
         "packageDependencies": [\
           ["acorn", "npm:8.15.0"],\
           ["acorn-walk", "npm:8.3.4"]\
@@ -312,7 +312,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["arg", [\
       ["npm:4.1.3", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/arg-npm-4.1.3-1748b966a8-10c0.zip/node_modules/arg/",\
+        "packageLocation": "../../.yarn/berry/cache/arg-npm-4.1.3-1748b966a8-10c0.zip/node_modules/arg/",\
         "packageDependencies": [\
           ["arg", "npm:4.1.3"]\
         ],\
@@ -321,7 +321,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["create-require", [\
       ["npm:1.1.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/create-require-npm-1.1.1-839884ca2e-10c0.zip/node_modules/create-require/",\
+        "packageLocation": "../../.yarn/berry/cache/create-require-npm-1.1.1-839884ca2e-10c0.zip/node_modules/create-require/",\
         "packageDependencies": [\
           ["create-require", "npm:1.1.1"]\
         ],\
@@ -330,7 +330,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["diff", [\
       ["npm:4.0.4", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/diff-npm-4.0.4-e9ea573423-10c0.zip/node_modules/diff/",\
+        "packageLocation": "../../.yarn/berry/cache/diff-npm-4.0.4-e9ea573423-10c0.zip/node_modules/diff/",\
         "packageDependencies": [\
           ["diff", "npm:4.0.4"]\
         ],\
@@ -339,14 +339,14 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["discord-api-types", [\
       ["npm:0.38.33", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/discord-api-types-npm-0.38.33-b360a08fe0-10c0.zip/node_modules/discord-api-types/",\
+        "packageLocation": "../../.yarn/berry/cache/discord-api-types-npm-0.38.33-b360a08fe0-10c0.zip/node_modules/discord-api-types/",\
         "packageDependencies": [\
           ["discord-api-types", "npm:0.38.33"]\
         ],\
         "linkType": "HARD"\
       }],\
       ["npm:0.38.49", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/discord-api-types-npm-0.38.49-0ad92b4f6b-10c0.zip/node_modules/discord-api-types/",\
+        "packageLocation": "../../.yarn/berry/cache/discord-api-types-npm-0.38.49-0ad92b4f6b-10c0.zip/node_modules/discord-api-types/",\
         "packageDependencies": [\
           ["discord-api-types", "npm:0.38.49"]\
         ],\
@@ -355,7 +355,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["discord.js", [\
       ["npm:14.26.4", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/discord.js-npm-14.26.4-d08dd16f19-10c0.zip/node_modules/discord.js/",\
+        "packageLocation": "../../.yarn/berry/cache/discord.js-npm-14.26.4-d08dd16f19-10c0.zip/node_modules/discord.js/",\
         "packageDependencies": [\
           ["@discordjs/builders", "npm:1.14.1"],\
           ["@discordjs/collection", "npm:1.5.3"],\
@@ -377,7 +377,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["fast-deep-equal", [\
       ["npm:3.1.3", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/fast-deep-equal-npm-3.1.3-790edcfcf5-10c0.zip/node_modules/fast-deep-equal/",\
+        "packageLocation": "../../.yarn/berry/cache/fast-deep-equal-npm-3.1.3-790edcfcf5-10c0.zip/node_modules/fast-deep-equal/",\
         "packageDependencies": [\
           ["fast-deep-equal", "npm:3.1.3"]\
         ],\
@@ -386,7 +386,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["json5", [\
       ["npm:2.2.3", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/json5-npm-2.2.3-9962c55073-10c0.zip/node_modules/json5/",\
+        "packageLocation": "../../.yarn/berry/cache/json5-npm-2.2.3-9962c55073-10c0.zip/node_modules/json5/",\
         "packageDependencies": [\
           ["json5", "npm:2.2.3"]\
         ],\
@@ -395,7 +395,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["lodash", [\
       ["npm:4.18.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/lodash-npm-4.18.1-a64c3070ac-10c0.zip/node_modules/lodash/",\
+        "packageLocation": "../../.yarn/berry/cache/lodash-npm-4.18.1-a64c3070ac-10c0.zip/node_modules/lodash/",\
         "packageDependencies": [\
           ["lodash", "npm:4.18.1"]\
         ],\
@@ -404,7 +404,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["lodash.snakecase", [\
       ["npm:4.1.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/lodash.snakecase-npm-4.1.1-b12cdbecb4-10c0.zip/node_modules/lodash.snakecase/",\
+        "packageLocation": "../../.yarn/berry/cache/lodash.snakecase-npm-4.1.1-b12cdbecb4-10c0.zip/node_modules/lodash.snakecase/",\
         "packageDependencies": [\
           ["lodash.snakecase", "npm:4.1.1"]\
         ],\
@@ -413,14 +413,14 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["magic-bytes.js", [\
       ["npm:1.12.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/magic-bytes.js-npm-1.12.1-f6b48625e4-10c0.zip/node_modules/magic-bytes.js/",\
+        "packageLocation": "../../.yarn/berry/cache/magic-bytes.js-npm-1.12.1-f6b48625e4-10c0.zip/node_modules/magic-bytes.js/",\
         "packageDependencies": [\
           ["magic-bytes.js", "npm:1.12.1"]\
         ],\
         "linkType": "HARD"\
       }],\
       ["npm:1.13.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/magic-bytes.js-npm-1.13.0-c863f49308-10c0.zip/node_modules/magic-bytes.js/",\
+        "packageLocation": "../../.yarn/berry/cache/magic-bytes.js-npm-1.13.0-c863f49308-10c0.zip/node_modules/magic-bytes.js/",\
         "packageDependencies": [\
           ["magic-bytes.js", "npm:1.13.0"]\
         ],\
@@ -429,7 +429,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["make-error", [\
       ["npm:1.3.6", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/make-error-npm-1.3.6-ccb85d9458-10c0.zip/node_modules/make-error/",\
+        "packageLocation": "../../.yarn/berry/cache/make-error-npm-1.3.6-ccb85d9458-10c0.zip/node_modules/make-error/",\
         "packageDependencies": [\
           ["make-error", "npm:1.3.6"]\
         ],\
@@ -438,7 +438,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["minimist", [\
       ["npm:1.2.8", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/minimist-npm-1.2.8-d7af7b1dce-10c0.zip/node_modules/minimist/",\
+        "packageLocation": "../../.yarn/berry/cache/minimist-npm-1.2.8-d7af7b1dce-10c0.zip/node_modules/minimist/",\
         "packageDependencies": [\
           ["minimist", "npm:1.2.8"]\
         ],\
@@ -456,14 +456,14 @@ const RAW_RUNTIME_STATE =
           ["ts-node", "virtual:87c33552991bc71890452e9153aee6430d259d4a06e76baa636e0680679365beb3ff552d12e9cd65c3b348b8ebae5bc820f39107509dea3c8d2dcf8dc52bdc52#npm:10.9.2"],\
           ["tsconfig-paths", "npm:4.2.0"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
-          ["ws", "virtual:7b8183fa17935e9277c71326b6374a2aa30cbc3f62e9a3e71b424145023cf1b09fd715bb037d68e2ac7b0658583a2df6fc0c9d164660f14b69e2a6c1bacf1f24#npm:8.21.0"]\
+          ["ws", "virtual:87c33552991bc71890452e9153aee6430d259d4a06e76baa636e0680679365beb3ff552d12e9cd65c3b348b8ebae5bc820f39107509dea3c8d2dcf8dc52bdc52#npm:8.23.0"]\
         ],\
         "linkType": "SOFT"\
       }]\
     ]],\
     ["strip-bom", [\
       ["npm:3.0.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/strip-bom-npm-3.0.0-71e8f81ff9-10c0.zip/node_modules/strip-bom/",\
+        "packageLocation": "../../.yarn/berry/cache/strip-bom-npm-3.0.0-71e8f81ff9-10c0.zip/node_modules/strip-bom/",\
         "packageDependencies": [\
           ["strip-bom", "npm:3.0.0"]\
         ],\
@@ -472,7 +472,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["ts-mixer", [\
       ["npm:6.0.4", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/ts-mixer-npm-6.0.4-5d9747bdf5-10c0.zip/node_modules/ts-mixer/",\
+        "packageLocation": "../../.yarn/berry/cache/ts-mixer-npm-6.0.4-5d9747bdf5-10c0.zip/node_modules/ts-mixer/",\
         "packageDependencies": [\
           ["ts-mixer", "npm:6.0.4"]\
         ],\
@@ -481,14 +481,14 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["ts-node", [\
       ["npm:10.9.2", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/ts-node-npm-10.9.2-3f3890b9ac-10c0.zip/node_modules/ts-node/",\
+        "packageLocation": "../../.yarn/berry/cache/ts-node-npm-10.9.2-3f3890b9ac-10c0.zip/node_modules/ts-node/",\
         "packageDependencies": [\
           ["ts-node", "npm:10.9.2"]\
         ],\
         "linkType": "SOFT"\
       }],\
       ["virtual:87c33552991bc71890452e9153aee6430d259d4a06e76baa636e0680679365beb3ff552d12e9cd65c3b348b8ebae5bc820f39107509dea3c8d2dcf8dc52bdc52#npm:10.9.2", {\
-        "packageLocation": "./.yarn/__virtual__/ts-node-virtual-bb59f0c00e/5/home/maik/.yarn/berry/cache/ts-node-npm-10.9.2-3f3890b9ac-10c0.zip/node_modules/ts-node/",\
+        "packageLocation": "./.yarn/__virtual__/ts-node-virtual-bb59f0c00e/3/.yarn/berry/cache/ts-node-npm-10.9.2-3f3890b9ac-10c0.zip/node_modules/ts-node/",\
         "packageDependencies": [\
           ["@cspotcode/source-map-support", "npm:0.8.1"],\
           ["@swc/core", null],\
@@ -526,7 +526,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["tsconfig-paths", [\
       ["npm:4.2.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/tsconfig-paths-npm-4.2.0-ac1edf8677-10c0.zip/node_modules/tsconfig-paths/",\
+        "packageLocation": "../../.yarn/berry/cache/tsconfig-paths-npm-4.2.0-ac1edf8677-10c0.zip/node_modules/tsconfig-paths/",\
         "packageDependencies": [\
           ["json5", "npm:2.2.3"],\
           ["minimist", "npm:1.2.8"],\
@@ -538,7 +538,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["tslib", [\
       ["npm:2.8.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/tslib-npm-2.8.1-66590b21b8-10c0.zip/node_modules/tslib/",\
+        "packageLocation": "../../.yarn/berry/cache/tslib-npm-2.8.1-66590b21b8-10c0.zip/node_modules/tslib/",\
         "packageDependencies": [\
           ["tslib", "npm:2.8.1"]\
         ],\
@@ -547,7 +547,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["typescript", [\
       ["patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/typescript-patch-6fda4d02cf-10c0.zip/node_modules/typescript/",\
+        "packageLocation": "../../.yarn/berry/cache/typescript-patch-6fda4d02cf-10c0.zip/node_modules/typescript/",\
         "packageDependencies": [\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"]\
         ],\
@@ -556,7 +556,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["undici", [\
       ["npm:6.27.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/undici-npm-6.27.0-00a86409ac-10c0.zip/node_modules/undici/",\
+        "packageLocation": "../../.yarn/berry/cache/undici-npm-6.27.0-00a86409ac-10c0.zip/node_modules/undici/",\
         "packageDependencies": [\
           ["undici", "npm:6.27.0"]\
         ],\
@@ -565,7 +565,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["undici-types", [\
       ["npm:7.16.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/undici-types-npm-7.16.0-0e23b08124-10c0.zip/node_modules/undici-types/",\
+        "packageLocation": "../../.yarn/berry/cache/undici-types-npm-7.16.0-0e23b08124-10c0.zip/node_modules/undici-types/",\
         "packageDependencies": [\
           ["undici-types", "npm:7.16.0"]\
         ],\
@@ -574,7 +574,7 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["v8-compile-cache-lib", [\
       ["npm:3.0.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/v8-compile-cache-lib-npm-3.0.1-4886071ece-10c0.zip/node_modules/v8-compile-cache-lib/",\
+        "packageLocation": "../../.yarn/berry/cache/v8-compile-cache-lib-npm-3.0.1-4886071ece-10c0.zip/node_modules/v8-compile-cache-lib/",\
         "packageDependencies": [\
           ["v8-compile-cache-lib", "npm:3.0.1"]\
         ],\
@@ -583,14 +583,21 @@ const RAW_RUNTIME_STATE =
     ]],\
     ["ws", [\
       ["npm:8.21.0", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/ws-npm-8.21.0-7629fe02dd-10c0.zip/node_modules/ws/",\
+        "packageLocation": "../../.yarn/berry/cache/ws-npm-8.21.0-7629fe02dd-10c0.zip/node_modules/ws/",\
         "packageDependencies": [\
           ["ws", "npm:8.21.0"]\
         ],\
         "linkType": "SOFT"\
       }],\
+      ["npm:8.23.0", {\
+        "packageLocation": "../../.yarn/berry/cache/ws-npm-8.23.0-1574681027-10c0.zip/node_modules/ws/",\
+        "packageDependencies": [\
+          ["ws", "npm:8.23.0"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
       ["virtual:7b8183fa17935e9277c71326b6374a2aa30cbc3f62e9a3e71b424145023cf1b09fd715bb037d68e2ac7b0658583a2df6fc0c9d164660f14b69e2a6c1bacf1f24#npm:8.21.0", {\
-        "packageLocation": "./.yarn/__virtual__/ws-virtual-8fd90c46a6/5/home/maik/.yarn/berry/cache/ws-npm-8.21.0-7629fe02dd-10c0.zip/node_modules/ws/",\
+        "packageLocation": "./.yarn/__virtual__/ws-virtual-8fd90c46a6/3/.yarn/berry/cache/ws-npm-8.21.0-7629fe02dd-10c0.zip/node_modules/ws/",\
         "packageDependencies": [\
           ["@types/bufferutil", null],\
           ["@types/utf-8-validate", null],\
@@ -605,11 +612,28 @@ const RAW_RUNTIME_STATE =
           "utf-8-validate"\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["virtual:87c33552991bc71890452e9153aee6430d259d4a06e76baa636e0680679365beb3ff552d12e9cd65c3b348b8ebae5bc820f39107509dea3c8d2dcf8dc52bdc52#npm:8.23.0", {\
+        "packageLocation": "./.yarn/__virtual__/ws-virtual-6cbc1631ce/3/.yarn/berry/cache/ws-npm-8.23.0-1574681027-10c0.zip/node_modules/ws/",\
+        "packageDependencies": [\
+          ["@types/bufferutil", null],\
+          ["@types/utf-8-validate", null],\
+          ["bufferutil", null],\
+          ["utf-8-validate", null],\
+          ["ws", "virtual:87c33552991bc71890452e9153aee6430d259d4a06e76baa636e0680679365beb3ff552d12e9cd65c3b348b8ebae5bc820f39107509dea3c8d2dcf8dc52bdc52#npm:8.23.0"]\
+        ],\
+        "packagePeers": [\
+          "@types/bufferutil",\
+          "@types/utf-8-validate",\
+          "bufferutil",\
+          "utf-8-validate"\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["yn", [\
       ["npm:3.1.1", {\
-        "packageLocation": "../../../../home/maik/.yarn/berry/cache/yn-npm-3.1.1-8ad4259784-10c0.zip/node_modules/yn/",\
+        "packageLocation": "../../.yarn/berry/cache/yn-npm-3.1.1-8ad4259784-10c0.zip/node_modules/yn/",\
         "packageDependencies": [\
           ["yn", "npm:3.1.1"]\
         ],\
